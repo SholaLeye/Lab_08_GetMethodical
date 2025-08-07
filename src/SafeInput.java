@@ -144,5 +144,18 @@ public class SafeInput {
         } while (!valid);
 
         return input;
+
     }
+
+    // PrettyHeader
+    public static void prettyHeader(String msg) {
+        int totalWidth = 60;
+        int padSize = (totalWidth - msg.length() - 6) / 2;
+        String pad = "*".repeat(padSize);
+
+        System.out.println("*".repeat(totalWidth));
+        System.out.println("***" + pad + msg + pad + "***");
+        System.out.println("*".repeat(totalWidth));
+    }
+
 }
